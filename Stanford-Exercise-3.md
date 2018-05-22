@@ -1,5 +1,3 @@
-Welcome to the MattKusz-Exercise3 wiki!
-
 In this exercise we looked at mulivariate linear regression using both gradient descent and normal equations. We were provided a training set that consisted of housing prices in Portland, Oregon. The y values are the prices of the house and the x values consist of both the living area and the number of bedrooms. There were a total of 47 training examples. First, gradient descent was used to to find the best learning rate for our cost function J(theta). Due to how large the the living areas could be we had to normalize our x values so our gradient descent equation would require less iterations to converge. The graph below shows us the different values of alpha that were used.
 
 [[/stanfordexercise3graphs/CostFunction.png|CostFunction]]

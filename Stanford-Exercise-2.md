@@ -1,5 +1,3 @@
-Welcome to the MattKusz-Exercise2 wiki!
-
 In this exercise we were given files that contained two arrays. The first array is the heights of multiple boys and the second array is their ages between 2 and 8. The y-values are their heights in meters and the x-values are the ages in years. There were a total of 50 data points. This graph shows what the distibution of the data points looks like.
 
 [[/stanfordexercise2graphs/HeightVsAge.png|HeightVs.Age]]
