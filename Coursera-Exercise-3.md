@@ -1,6 +1,6 @@
 In this exercise we used one-vs-all logistic regression along with neural networks to recognize hand written digits. These digits ranged from 0 to 9. We were provided a matlab file that contained an X matrix and a y matrix. The X matrix consisted of a (5000, 400) matrix where each row represented a number. Images can be put together into a (20, 20) grid to show what they are. Here are a couple of examples:
 
-[[/courseraexercise3images/10Num1-1.png|image1]]
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise3/graphs/10Num1-1.png)
 
 [[/courseraexercise3images/10Num2-1.png|image2]]
 
