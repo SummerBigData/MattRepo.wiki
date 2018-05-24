@@ -1,14 +1,14 @@
 In this exercise we used one-vs-all logistic regression along with neural networks to recognize hand written digits. These digits ranged from 0 to 9. We were provided a matlab file that contained an X matrix and a y matrix. The X matrix consisted of a (5000, 400) matrix where each row represented a number. Images can be put together into a (20, 20) grid to show what they are. Here are a couple of examples:
 
-[[/courseraexercise3images/10Num1.png|image1]]
+[[/courseraexercise3images/10Num1-1.png|image1]]
 
-[[/courseraexercise3images/10Num2.png|image2]]
+[[/courseraexercise3images/10Num2-1.png|image2]]
 
-[[/courseraexercise3images/10Num3.png|image3]]
+[[/courseraexercise3images/10Num3-1.png|image3]]
 
 Here's a list of the numbers in order:
 
-[[/courseraexercise3images/Num1thru9.png|image4]]
+[[/courseraexercise3images/Num1thru9-1.png|image4]]
 
 The y matrix was a column vector that had the numbers 1-10 in it indicating what number each corresponding row in our X matrix represented. The number 10 was used for 0 since matlab doesn't start its indices at 0. We then set up a vectorized cost function, cost function gradient, and sigmoid function. We implemented regularizing for the cost function and the cost function gradient. We then proceeded to use one-vs-all classification. We trained a classifier for each digit in our dataset. We did this by setting the digit we wanted to train equal to 1 and the rest equal to 0 in our y array and did this for each digit. We then minimized our cost function and stored the computed thetas for each digit. We took those thetas and our X matrix and plugged it into the sigmoid function to get the probabilities of what each digit was. Afterwards we looked to see how accurate our program was at identifying the numbers given. Here is a graph of how accurate our program is based on different lambdas:
 
