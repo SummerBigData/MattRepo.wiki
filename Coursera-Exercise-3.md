@@ -32,7 +32,7 @@ We then implemented a neural network using the weights that were supplied to us.
 8: 95.8% correct
 9: 99.2% correct
 
-Here is a bar graph to accompany these percentages
+Here is a bar graph to accompany these percentages:
 
 [[/courseraexercise3images/neuralNetworkBarGraph.png|image7]]
 
