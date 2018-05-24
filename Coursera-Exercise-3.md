@@ -16,7 +16,7 @@ The y matrix was a column vector that had the numbers 1-10 in it indicating what
 
 The CG method was used to minimize our cost function. We can see as our lambda got larger the accuracy dicreased. So we are not over-fitting as much as lambda increases. Here is a bar graph when the BFGS method was used to minimize our cost function:
 
-[[/courseraexercise3images/differentlambdasBFGS.png|image6]]
+[[/courseraexercise3images/differentLambdasBFGS.png|image6]]
 
 On average it looks like the accuracy of our program was worse using this method.
 
@@ -38,4 +38,4 @@ Here is a bar graph to accompany these percentages
 
 We also decided to take a peak into the hidden layer and see what our numbers looked like inside. Here is an image of one set of numbers that ranges, in order, from 0-9.
 
-[[/courseraexercise3images/hiddenLayer1thru9.png|image8]]
+[[/courseraexercise3images/hiddenLayer1Thru9.png|image8]]
