@@ -21,15 +21,25 @@ The CG method was used to minimize our cost function. We can see as our lambda g
 On average it looks like the accuracy of our program was worse using this method.
 
 We then implemented a neural network using the weights that were supplied to us. We were given a (25, 401) theta matrix for the first use of our sigmoid equation, and a (10, 26) theta matrix for our second use of our sigmoid equation. We used feedforward propogation to find our predictions from each time we used our sigmoid function. Our accuracy is as follows:
+
 0: 98.2% correct
+
 1: 97.0% correct
+
 2: 96.0% correct
+
 3: 96.8% correct
+
 4: 98.4% correct
+
 5: 98.6% correct
+
 6: 97.0% correct
+
 7: 98.2% correct
+
 8: 95.8% correct
+
 9: 99.2% correct
 
 Here is a bar graph to accompany these percentages:
