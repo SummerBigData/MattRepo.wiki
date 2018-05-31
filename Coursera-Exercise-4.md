@@ -25,7 +25,21 @@ Random:
 
 ![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/theta1RandomizedVisual-1.png)
 
-Here is a closer look at two of the images.
+Here is a closer look at two of the images. The first one is from the ordered trained set and the second is from the random trained set.
 
 ![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta1Ordered.png)
 ![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta1Random.png)
+
+Here is a visualization of theta2:
+
+Ordered:
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/theta2OrderedVisual-1.png)
+
+Random:
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/theta2RandomizedVisual-2.png)
+
+Here is a closer look at two of the images. The first one is from the ordered trained set and the second is from the random trained set.
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta2Ordered.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta2Random.png)
