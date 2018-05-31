@@ -12,8 +12,19 @@ Next we trained all 5000 data points and then tested it on the same 5000 data po
 
 Then we visualized the hidden layer a2 to see what it look like.
 
+![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/a2LayerVisual-1.png)
+
+We also visualized the first theta array for both the 5000 trained set done in order, and 5000 trained set done randomly.
+
+Ordered:
+
+![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/theta1Visual-1.png)
 
 
-We also visualized the first theta array.
+Random:
+
+![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/theta1RandomizedVisual-1.png)
+
+Here is a closer look at two of the images.
 
 
