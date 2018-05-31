@@ -2,6 +2,18 @@ In this Coursera exercise we used backpropagation to calculate our gradient and 
 
 500 data points (ordered 1-9): 94.2, 94.8, 84.8, 81.4, 87.6, 82.8, 93.4, 90.6, 85.6, 78.4
 
-500 data points (random):      95.0, 95.2, 86.2, 80.4, 86.4, 82.0, 93.4, 90.2, 85.2, 78.6 
+500 data points (random): 95.0, 95.2, 86.2, 80.4, 86.4, 82.0, 93.4, 90.2, 85.2, 78.6 
 
 Next we trained all 5000 data points and then tested it on the same 5000 data points. Here are the results:
+
+5000 data points (ordered 1-9): 99.8, 99.8, 99.6, 98.8, 99.4, 99.6, 99.8, 99.6, 99.6, 99.0
+
+5000 data points (random): 99.8, 100, 99.6, 98.4, 99.4, 99.8, 99.6, 99.6, 100, 99.4
+
+Then we visualized the hidden layer a2 to see what it look like.
+
+
+
+We also visualized the first theta array.
+
+
