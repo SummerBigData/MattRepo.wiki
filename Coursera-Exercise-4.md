@@ -27,4 +27,5 @@ Random:
 
 Here is a closer look at two of the images.
 
-
+![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta1Ordered.png)
+![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta1Random.png)
