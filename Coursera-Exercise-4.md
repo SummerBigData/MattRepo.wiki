@@ -12,7 +12,7 @@ Next we trained all 5000 data points and then tested it on the same 5000 data po
 
 Then we visualized the hidden layer a2 to see what it looked like.
 
-![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/a2LayerVisual-1.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/a2LayerVisualInterp-1.png)
 
 We also visualized the first theta array for both the 5000 trained set done in order, and 5000 trained set done randomly.
 
@@ -27,19 +27,19 @@ Random:
 
 Here is a closer look at two of the images. The first one is from the ordered trained set and the second is from the random trained set.
 
-![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta1Ordered.png)
-![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta1Random.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta1OrderedInterp.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta1RandomInterp.png)
 
 Here is a visualization of theta2:
 
 Ordered:
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/theta2OrderedVisual-1.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/theta2OrderedVisualInterp-1.png)
 
 Random:
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/theta2RandomizedVisual-2.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/theta2RandomizedVisualInterp-1.png)
 
 Here is a closer look at two of the images. The first one is from the ordered trained set and the second is from the random trained set.
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta2Ordered.png)
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta2Random.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta2OrderedInterp.png)
+![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta2RandomInterp.png)
