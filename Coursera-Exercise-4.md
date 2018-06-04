@@ -43,3 +43,18 @@ Random:
 Here is a closer look at two of the images. The first one is from the ordered trained set and the second is from the random trained set.
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/singleTheta2OrderedInterp.png)
 ![](https://github.com/SummerBigData/MattRepo/blob/master/CourseraExcercise4/graphs/singleTheta2RandomInterp.png)
+
+Next we looked at the MNIST data set. It comprises of a 60,000 training set and a 10,000 test set that are all randomized. Both sets have an x array that is (60000, 784), which means each row is a flattened 28x28 image, and a y array that indicates what digit each corresponding x row represents. First we trained different amounts of the training set for an hour each and here is what the results are:
+
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/barDIfferentTrainingSizes.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/avgAccDiffTrainingSizes.png)
+
+Next we ran the 60,000 sized training set with different lambda values.
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/60000AccDiffLValues.png)
+
+Lastly, we ran the 60,000k training set for 3 hours. We had an average accuracy of 95.53%.
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/60000Acc3Hours.png)
