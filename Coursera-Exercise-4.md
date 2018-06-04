@@ -51,10 +51,18 @@ Next we looked at the MNIST data set. It comprises of a 60,000 training set and 
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/avgAccDiffTrainingSizes.png)
 
-Next we ran the 60,000 sized training set with different lambda values.
+Next, we ran a 30,000 sized training set with different lambda values.
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/60000AccDiffLValues.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/30000AccDiffLValues.png)
 
-Lastly, we ran the 60,000k training set for 3 hours. We had an average accuracy of 95.53%.
+Then, we ran the 60,000 training set for 3 hours. We had an average accuracy of 95.53%.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/60000Acc3Hours.png)
+
+Later, we used that same training set to see what would happen if we rotated our images 180 degrees. Here are the average values:
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/AvgAccRot.png)
+
+Here is a sample of some of the accuracies for each digit:
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/AccRot.png)
