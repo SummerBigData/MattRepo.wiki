@@ -66,3 +66,20 @@ Later, we used that same training set to see what would happen if we rotated our
 Here is a sample of some of the accuracies for each digit:
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/AccRot.png)
+
+
+We then created an image of each digit and rotated them like we did early.
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST0-1.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST30-1.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST60-1.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST90-1.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST120-1.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST150-1.png)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST180-1.png)
