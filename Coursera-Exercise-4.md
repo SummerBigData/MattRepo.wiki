@@ -51,7 +51,9 @@ Next we looked at the MNIST data set. It comprises of a 60,000 training set and 
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/avgAccDiffTrainingSizes.png)
 
-Next, we ran a 30,000 sized training set with different lambda values.
+We used a tolerance of 1e-4 for our minimize function and only the 500, 5000, and 10000 converged within an hour. The rest were not finished when they ran out of time.
+
+Next, we ran a 30,000 sized training set with different lambda values. We can see that 0.01 and 100 are not good values.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/30000AccDiffLValues.png)
 
@@ -63,12 +65,12 @@ Later, we used that same training set to see what would happen if we rotated our
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/AvgAccRot.png)
 
-Here is a sample of some of the accuracies for each digit:
+The accuracy gets worse until a certain point and then starts to get a little bit better. This could be due to some of the numbers looking close to the original when completely flipped. Here is a sample of some of the accuracies for each digit:
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/AccRot.png)
 
 
-We then created an image of each digit and rotated them like we did early.
+We then created an image of each digit and rotated them like we did earlier to see what they would look like.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/MNIST0-1.png)
 
