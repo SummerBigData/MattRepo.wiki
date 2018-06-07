@@ -61,7 +61,7 @@ Then, we ran the 60,000 training set for 3 hours. We had an average accuracy of 
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/60000Acc3Hours.png)
 
-Later, we used that same training set to see what would happen if we rotated our images 180 degrees. Here are the average values:
+Later, we used that same training set to see what would happen if we rotated our test set's images 180 degrees. Here are the average values:
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/AvgAccRot.png)
 
