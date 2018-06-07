@@ -3,6 +3,10 @@ In this exercise we implemented a sparse autoencoder algorithm to show that edge
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSparseAutoencoder/images/inputOutputAll.png)
 
 
+We had calculated the average error of each pixel use this equation
+
+![](https://raw.githubusercontent.com/SummerBigData/SurenRepo/master/SparseAutoEnc/ErrEquationBetter.png)
+
 Now for visualizing the input that would maximally activate one of the nodes in our hidden layer. This was done by using the equation
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSparseAutoencoder/images/maxactivationeqsmallerer.png)
