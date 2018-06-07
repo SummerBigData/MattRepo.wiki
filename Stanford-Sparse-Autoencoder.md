@@ -5,7 +5,7 @@ In this exercise we implemented a sparse autoencoder algorithm to show that edge
 
 Now for visualizing the input that would maximally activate one of the nodes in our hidden layer. This was done by using the equation
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSparseAutoencoder/images/maxactivationeq.png)
+1[](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSparseAutoencoder/images/maxactivationeqsmaller.png)
 
 Where x was assumed to be normalized (which it is).
 
