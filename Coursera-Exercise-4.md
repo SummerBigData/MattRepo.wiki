@@ -53,7 +53,7 @@ Next we looked at the MNIST data set. It comprises of a 60,000 training set and 
 
 We used a tolerance of 1e-4 for our minimize function and only the 500, 5000, and 10000 converged within an hour. The rest were not finished when they ran out of time.
 
-Next, we ran a 30,000 sized training set with different lambda values. We can see that 0.01 and 100 are not good values.
+Next, we ran a 30,000 sized training set with different lambda values. We used a tolerance of 1e-3 this time so our minimize function would converge faster. We can see that 0.01 and 100 are not good values.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/CourseraExcercise4/graphs/30000AccDiffLValues.png)
 
