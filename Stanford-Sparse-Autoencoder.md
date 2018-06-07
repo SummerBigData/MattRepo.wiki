@@ -3,7 +3,7 @@ In this exercise we implemented a sparse autoencoder algorithm to show that edge
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSparseAutoencoder/images/inputOutputAll-1.png)
 
 
-We had calculated the average error of each pixel use this equation
+We calculated the average error of each pixel use this equation
 
 ![](https://raw.githubusercontent.com/SummerBigData/SurenRepo/master/SparseAutoEnc/ErrEquationBetter.png)
 
