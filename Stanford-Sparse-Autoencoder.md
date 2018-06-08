@@ -7,7 +7,7 @@ We needed to create a (10000, 64) array, where each row represents a random (8, 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSparseAutoencoder/images/inputOutputAll-1.png)
 
 
-We calculated the average error of each pixel use this equation
+We calculated the average error of each pixel using this equation
 
 ![](https://raw.githubusercontent.com/SummerBigData/SurenRepo/master/SparseAutoEnc/ErrEquationBetter.png)
 
