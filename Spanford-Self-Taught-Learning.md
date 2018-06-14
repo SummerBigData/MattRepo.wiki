@@ -22,6 +22,6 @@ We ran our softmax classifier with the weights obtained from these values and he
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSelfTaughtLearning/images/AvgAccDiffLambdaBeta0.5SoftmaxMNIST.png)
 
-Here are what the accuracies of each individual number are:
+Here are what the accuracies of each individual number were:
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSelfTaughtLearning/images/NumAccDiffLambdaBeta0.5SoftmaxMNIST.png)
