@@ -26,10 +26,10 @@ Here are what the accuracies of each individual number were:
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSelfTaughtLearning/images/NumAccDiffLambdaBeta0.5SoftmaxMNIST.png)
 
-Afterwards, we tested with a lambda values of 0.03 for out sparse autoencoder and get beta at 0.5 and rho at 0.1. These are the max activations:
+Afterwards, we tested with a lambda value of 0.03 for our sparse autoencoder and set beta at 0.5 and rho at 0.1. These are the max activations:
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSelfTaughtLearning/images/finalWeightsRho0.1Lambda0.03Beta0.5Size60000HL200MNISTFULLsae.png)
 
-This is the average accuracy we received for each lambda value for out SoftMax classifier.
+This is the average accuracy we received for each lambda value for our softmax classifier.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordSelfTaughtLearning/images/AvgAccDiffLambdaBeta0.5SoftmaxMNISTSAEL0.03.png)
