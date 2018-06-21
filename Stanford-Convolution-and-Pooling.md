@@ -10,7 +10,7 @@ We set up our convolution and pooling code and ran it on the full amount of trai
 
 We checked to see what classes were being mixed up
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/ConfusionMatrix.png)
 
 We then went a step forward and added a hidden layer of different sizes to see if we could increase out accuracy. Here is a comparison of the different hidden layers accuracies.
 
