@@ -4,9 +4,9 @@ In this exercise we are applying convolution and pooling to the features we lear
 
 We first set up our convolution and pooling code and ran it on the full amount of training images. After that we first set up our softmax code with no hidden layer and ran it with the full test set. Here are the resulting accuracies.
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/accEachClassNoHL.png)
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/avgAccClassNoHL.png)
 
 We checked to see what classes were being mixed up
 
@@ -14,6 +14,6 @@ We checked to see what classes were being mixed up
 
 We then went a step forward and added a hidden layer of different sizes to see if we could increase out accuracy. Here is a comparison of the different hidden layers accuracies.
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/avgaAccClassDiffHL.png)
 
 It seems that adding hidden layers did not help us become more accurate.
