@@ -1,0 +1,1 @@
+In this exercise we applying convolution and pooling to the features we learned from our (8, 8, 3) patches in our linear decoder. We will then trained our convolved and pooled features using SoftMax regression. Our training set and test set used was from a subset of the STL-10 images. We used 2000 training images and 3200 testing images.
