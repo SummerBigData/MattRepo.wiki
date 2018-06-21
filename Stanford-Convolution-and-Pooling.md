@@ -14,6 +14,6 @@ We checked to see what classes were being mixed up.
 
 We then went a step forward and added a hidden layer of different sizes to see if we could increase out accuracy. Here is a comparison of the different hidden layers accuracies.
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/avgaAccClassDiffHL.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/avgAccClassDiffHL.png)
 
 It seems that adding hidden layers did not help us become more accurate.
