@@ -11,4 +11,4 @@ We also checked the accuracy of out linear decoder by comparing the outputs agai
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordLearningColorFeaturesWithSparseAutoencoders/images/inputVsOutput.png
 )
 
-Our error ended up being N/A%.
+Our error ended up being 14.9%.
