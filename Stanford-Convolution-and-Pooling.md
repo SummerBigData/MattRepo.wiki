@@ -12,7 +12,7 @@ We checked to see what classes were being mixed up.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/ConfusionMatrix.png)
 
-We then went a step forward and added a hidden layer of different sizes to see if we could increase out accuracy. Here is a comparison of the different hidden layers accuracies.
+We then went a step forward and added a hidden layer of different sizes to see if we could increase out accuracy. We did this by computing our hidden layer using logistic regression and computed those weights in our cost function. We still used softmax regression for our output layer. Here is a comparison of the different hidden layers accuracies.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionAndPooling/images/avgAccClassDiffHL.png)
 
