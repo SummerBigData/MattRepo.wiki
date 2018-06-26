@@ -18,7 +18,7 @@ A lambda of 1e-5 gave us the best average accuracy. Here are the individual accu
 
 Since we didn't follow the instructions given in the exercise here are the steps we took to complete this exercise.
 
-1. Extracted 10k (15, 15) patches from random images in the MNIST dataset
+1. Extracted 10k (15, 15) patches from random images in the MNIST dataset.
 
 [Code used](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/grab_data.py)
 
@@ -27,12 +27,16 @@ Since we didn't follow the instructions given in the exercise here are the steps
 [Code used](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/sae.py)
 
 
-3. Loaded the features into a python code that would call a function for convolution and a function for pooling (Code was done in a previous exercise with the STL-10 images). Main difference is only having 100 convolution layers instead of 400 and grabbing the MNIST data instead of STL-10 images.
+3. Loaded the features into a python code that would call a function for convolution and a function for pooling (Code was done in a previous exercise with the STL-10 images). Main differences are having a 100 hidden layer size instead of 400, grabbing the MNIST data instead of STL-10 images, and not dealing with whitening or subtracting the mean off of anything.
 
-4. Convolved features. The code from STL-10 to MNIST is different.
+4. Numbers 5 and 6 were done in batches of 20 features until all 100 were convolved and pooled.
 
-[Used on STL-10](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionAndPooling/cnn_convolve.py), [Used on MNIST](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/cnn_convolve.py) 
+5. Convolved features. The code from STL-10 to MNIST is different. You do not need to do any whitening or mean subtracting and you can remove the for loop used for the three different colors since the MNIST dataset is greyscale.
 
-`
+[Used on STL-10](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionAndPooling/cnn_convolve.py) 
+[Used on MNIST](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/cnn_convolve.py) 
 
-4. Convolved features
+
+6. Pooled features (Used the same code from previous exercise on STL-10).
+
+7. Used softmax classifier (Done in previous STL-10 exercise). Main difference is obtaining MNIST data instead of STL-10 data. Optimal lambda value was 1e-5.
