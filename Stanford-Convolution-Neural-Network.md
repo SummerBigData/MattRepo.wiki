@@ -20,5 +20,4 @@ Since we didn't follow the instructions given in the exercise here are the steps
 
 1. Extracted 10k (15, 15) patches from random images in the MNIST dataset
 
-Code used:`https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/grab_data.py
-`
+Code used: https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/grab_data.py
