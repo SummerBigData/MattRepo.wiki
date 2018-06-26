@@ -10,19 +10,19 @@ Our images seem grainy so we used Suren's parameters to see if we could do bette
 
 ![]()
 
-We decided to stick with Suren's parameters as they seemed to give us the best images. We then went on to pooling and convolving the full 60k training set and 10k test set with the features that were learned from these patches. The final size would be (2, 2) features. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems.
+We decided to stick with Suren's parameters as they seemed to give us the best images. We then went on to pooling and convolving the full 60k training set and 10k test set with the features that were learned from these patches. The final size would be (2, 2) features. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems (had 16gb allocated).
 
 We ran our softmax classifier with different hidden layer sizes to see what the best size would be when training on our pooled features. Here are the different accuracies.
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionalNeuralNetwork/images/AvgAccVsHLSizeMNIST.png)
 
 We chose to use a hidden layer size of 100 since that gave us the best results and tried different lambda values on it. Here are the average accuracies.
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionalNeuralNetwork/images/AvgAccVsLambdaValMNIST.png)
 
-A lambda of 1e-5 gave us the best average accuracy. Here are the individual accuracies for each digit.
+A lambda of 1e-5 gave us the best average accuracy. Here are the individual accuracies for each digit with this value of lambda.
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionalNeuralNetwork/images/DigitAccHL100Lambda1e-5.png)
 
 # Instructions
 
