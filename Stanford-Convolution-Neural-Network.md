@@ -1,16 +1,8 @@
-This exercise was done similar to the one involving the STL-10 subset of images, but now we are using the MNIST data set. This means instead of having images in RGB we just have greyscale, simplifying our sparse autoencoder and convolution. First we set up a function that gave use 10k (15, 25) patches from random MNIST digit images that would be used in our sparse autoencoder. We ran multiple tests with different lambda values with a hidden layer of size 100, here are what some of the max activations looked like.
+This exercise was done similar to the one involving the STL-10 subset of images, but now we are using the MNIST data set. This means instead of having images in RGB we just have greyscale, simplifying our sparse autoencoder and convolution. First we set up a function that gave use 10k (15, 25) patches from random MNIST digit images that would be used in our sparse autoencoder. We ran multiple tests with different lambda values with a hidden layer of size 100, here are what some of the max activations looked like. The image on the bottom right was from the sae with Suren's parameters.
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionalNeuralNetwork/images/AllTrials.png)
 
-We then tried a different lambda value.
-
-![]()
-
-Our images seem grainy so we used Suren's parameters to see if we could do better and this is the result.
-
-![]()
-
-We decided to stick with Suren's parameters as they seemed to give us the best images. We then went on to pooling and convolving the full 60k training set and 10k test set with the features that were learned from these patches. The final size would be (2, 2) features. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems (had 16gb allocated).
+The image on the bottom right was from the sae with Suren's parameters. The max activations are less grainy and look more like men strokes, so we chose those parameters to work with. We then went on to pooling and convolving the full 60k training set and 10k test set with the features that were learned from these patches. The final size would be (2, 2) features. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems (had 16gb allocated).
 
 We ran our softmax classifier with different hidden layer sizes to see what the best size would be when training on our pooled features. Here are the different accuracies.
 
