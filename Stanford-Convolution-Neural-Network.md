@@ -38,6 +38,6 @@ Since we didn't follow the instructions given in the exercise here are the steps
 [Used on MNIST](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/cnn_convolve.py) 
 
 
-6. Pooled features (Used the same code from previous exercise on STL-10).
+6. Pooled features (Used the same code from previous exercise on STL-10). Dimension of our pooling region was 7, so after pooling our features were (2, 2).
 
 7. Used softmax classifier (Done in previous STL-10 exercise). Main difference is obtaining MNIST data instead of STL-10 data. Optimal lambda value was 1e-5.
