@@ -33,7 +33,8 @@ Since we didn't follow the instructions given in the exercise here are the steps
 
 5. Convolved features. The code from STL-10 to MNIST is different. You do not need to do any whitening or mean subtracting and you can remove the for loop used for the three different colors since the MNIST dataset is greyscale.
 
-[Used on STL-10](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionAndPooling/cnn_convolve.py) 
+[Used on STL-10](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionAndPooling/cnn_convolve.py)
+ 
 [Used on MNIST](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/cnn_convolve.py) 
 
 
