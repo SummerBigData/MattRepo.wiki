@@ -1,0 +1,31 @@
+This exercise was done similar to the one involving the STL-10 subset of images, but now we are using the MNIST data set. This means instead of having images in RGB we just have greyscale, simplifying our sparse autoencoder and convolution. First we set up a function that gave use 10k (15, 25) patches from random MNIST digit images that would be used in our sparse autoencoder. We ran multiple tests with different lambda values with a hidden layer of size 100, here are what some of the max activations looked like.
+
+![]()
+
+We then tried a different lambda value.
+
+![]()
+
+Our images seem grainy so we used Suren's parameters to see if we could do better and this is the result.
+
+![]()
+
+We decided to stick with Suren's parameters as they seemed to give us the best images. We then went on to pooling and convolving the full 60k training set and 10k test set with the features that were learned from these patches. The final size would be (2, 2) features. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems.
+
+We ran our softmax classifier with different hidden layer sizes to see what the best size would be when training on our pooled features. Here are the different accuracies.
+
+![]()
+
+We chose to use a hidden layer size of 100 since that gave us the best results and tried different lambda values on it. Here are the average accuracies.
+
+![]()
+
+A lambda of 1e-5 gave us the best average accuracy. Here are the individual accuracies for each digit.
+
+![]()
+
+# Instructions
+
+Since we didn't follow the instructions given in the exercise here are the steps we took to complete this exercise.
+
+1. 
