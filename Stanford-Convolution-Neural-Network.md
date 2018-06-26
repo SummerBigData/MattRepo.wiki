@@ -21,3 +21,18 @@ Since we didn't follow the instructions given in the exercise here are the steps
 1. Extracted 10k (15, 15) patches from random images in the MNIST dataset
 
 [Code used](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/grab_data.py)
+
+2. Ran the patches through our sparse autoencoder using a hidden layer size of 100 (Code was set up in a previous exercise). The best values we used were Lambda = 1e-3, Beta = 0.5, Rho = 0.05.
+
+[Code used](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/sae.py)
+
+
+3. Loaded the features into a python code that would call a function for convolution and a function for pooling (Code was done in a previous exercise with the STL-10 images). Main difference is only having 100 convolution layers instead of 400 and grabbing the MNIST data instead of STL-10 images.
+
+4. Convolved features. The code from STL-10 to MNIST is different.
+
+[Used on STL-10](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionAndPooling/cnn_convolve.py), [Used on MNIST](https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/cnn_convolve.py) 
+
+`
+
+4. Convolved features
