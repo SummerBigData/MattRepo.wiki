@@ -1,8 +1,8 @@
-This exercise was done similar to the one involving the STL-10 subset of images, but now we are using the MNIST data set. This means instead of having images in RGB we just have greyscale, simplifying our sparse autoencoder and convolution. First we set up a function that gave use 10k (15, 15) patches from random MNIST digit images that would be used in our sparse autoencoder. In our sparse autoencoder we ran multiple tests with different lambda values with a hidden layer of size 100, here are what some of the max activations looked like.
+This exercise was done similar to the one involving the STL-10 subset of images, but now we are using the MNIST data set. This means instead of having images in RGB we just have greyscale, simplifying our sparse autoencoder and convolution. First we set up a function that gave use 10k (15, 15) patches from random MNIST digit images that would be used in our sparse autoencoder. We chose (15, 15) to avoid having any patches that showed only white space. In our sparse autoencoder we ran multiple tests with different lambda values with a hidden layer of size 100, here are what some of the max activations looked like.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionalNeuralNetwork/images/AllTrials.png)
 
-The image on the bottom right was with Suren's parameters. The max activations are less grainy and look more like pen strokes, so we chose those parameters to work with. We then went on to pooling and convolving the features that were learned from these patches with the full 60k training set and 10k test set. The final size would be (2, 2) features for both the training and test set. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems (had 16gb allocated). We ran our softmax classifier with different hidden layer sizes to see what the best size would be when training on our pooled features. The hidden layer was computed using logistic regression while the output layer used softmax regression. Here are the different accuracies.
+The image on the bottom right was with Suren's parameters. The max activations are less grainy and look more like pen strokes, so we chose those parameters to work with. We then went on to convolving and pooling (mean pooling) the features that were learned from these patches with the full 60k training set and 10k test set. The final size would be (2, 2) features for both the training and test set. We chose to reduce the size of the features to (2, 2) since (7, 7) was too large and when trying to reshape with this size we ran into memory problems (had 16gb allocated). We ran our softmax classifier with different hidden layer sizes to see what the best size would be when training on our pooled features. The hidden layer was computed using logistic regression while the output layer used softmax regression. Here are the different accuracies.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/StanfordConvolutionalNeuralNetwork/images/AvgAccVsHLSizeMNIST.png)
 
@@ -18,4 +18,7 @@ A lambda of 1e-5 gave us the best average accuracy. Here are the individual accu
 
 Since we didn't follow the instructions given in the exercise here are the steps we took to complete this exercise.
 
-1. 
+1. Extracted 10k (15, 15) patches from random images in the MNIST dataset
+
+Code used:`https://github.com/SummerBigData/MattRepo/blob/master/StanfordConvolutionalNeuralNetwork/grab_data.py
+`
