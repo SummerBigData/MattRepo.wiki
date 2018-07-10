@@ -6,9 +6,3 @@ The images of each leaf are titled after the corresponding id in the training an
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/data_provided/9Species.jpg)
 
-
-My first attempt at classifying the leaves involved using SoftMax regression that had two hidden layers. The first hidden layer was of size 350 and the second was of size 100. Using Keras my best results were obtained when I used a total of 200 epochs. I received a Kaggle score of 0.06947, the lower the score the better. Here are some statistic of four separate runs using different amounts of epochs (I set up a callback function to prevent overfitting, but it didn't seem to work). 
-
-![]()
-
-For the 200 epoch run I checked to see what leaves were wrong. Since the test set is not labeled I looked at leaves that were picked put had an overall low probability (Probability < 0.7). This may not be an accurate way to check, but I was curious to see what the leaves would look like.
