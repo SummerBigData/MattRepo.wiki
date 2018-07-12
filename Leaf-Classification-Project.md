@@ -22,3 +22,5 @@ Here's a comparison using his method and using SciPy's image resize function.
 As we can see, AbhijeetMulgund's method produces better results. Although the current dimensions losses some of the features on the leaves so I tried increasing the dimensions.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/ComparisonsofImage6.jpg)
+
+It should be noted that the dimensions of the original image are (331, 771).
