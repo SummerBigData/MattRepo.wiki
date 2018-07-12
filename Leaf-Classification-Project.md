@@ -6,3 +6,19 @@ The images of each leaf are titled after the corresponding id in the training an
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/data_provided/9Species.jpg)
 
+I decided to use SoftMax regression first and see how accurate I could be with only that. This involved using only the data given to me in the training set and not using the images at all. I used three hidden layers, the first one being size 400, second one size 280, and third one size 140. There was a dropout after each hidden layer. It ran for a total of 299 epochs and I used a batch size of 10. My val_loss was 0.00793 and I received a Kaggle score of 0.03473 which put me around the 460 spot on the public leaderboards. I want to try to use larger hidden layer sizes, but when I submit jobs to the supercomputer keras doesn't seem to run properly and I receive horrible results. Thus, that is currently on hold.
+
+
+Now I am trying to set up a CNN and utilize the images given to see if I can get better results. The main problem currently is the different dimesnions each picture has. This means I have to resize each image to the same dimensions, which can be a problem since some images are very wide, or long, and some are nearly square. First, I used SciPy's image resize function, but ha run into issues which will be shown shortly. After not figuring how to fix the issues I went to the discussion board for the competition to see other people's method of resizing the images. I find a method used by AbhijeetMulgund that works ell with resizing the images. Here is a link to the discussion I read through.
+
+[https://github.com/SummerBigData/MattRepo/wiki/Leaf-Classification-Project/_edit](https://github.com/SummerBigData/MattRepo/wiki/Leaf-Classification-Project/_edit)
+
+Here's a comparison using his method and using SciPy's image resize function.
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/scipyVsPathOsJoin.jpg)
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/scipyVsPathOsJoin2.jpg)
+
+As we can see, AbhijeetMulgund's method produces better results. Although the current dimensions losses some of the features on the leaves so I tried increasing the dimensions.
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/ComparisonsofImage6.jpg)
