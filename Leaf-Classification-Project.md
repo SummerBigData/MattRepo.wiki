@@ -21,7 +21,7 @@ Here's a comparison using his method and using SciPy's image resize function.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/scipyVsPathOsJoin3.jpg)
 
-As we can see, AbhijeetMulgund's method produces better results. Although the current dimensions losses some of the features on the leaves so I tried increasing the dimensions.
+As we can see, AbhijeetMulgund's method scales the dimensions so the image looks closer to the original image, but SciPy's image reshape function keeps more details of the images structure. So, to combat this problem I just increased the dimensions of using AbhijeetMulgund's method.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/ComparisonsofImage6.jpg)
 
