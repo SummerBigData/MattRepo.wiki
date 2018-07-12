@@ -11,7 +11,7 @@ I decided to use SoftMax regression first and see how accurate I could be with o
 
 Now I am trying to set up a CNN and utilize the images given to see if I can get better results. The main problem currently is the different dimesnions each picture has. This means I have to resize each image to the same dimensions, which can be a problem since some images are very wide, or long, and some are nearly square. First, I used SciPy's image resize function, but ha run into issues which will be shown shortly. After not figuring how to fix the issues I went to the discussion board for the competition to see other people's method of resizing the images. I find a method used by AbhijeetMulgund that works ell with resizing the images. Here is a link to the discussion I read through.
 
-[https://github.com/SummerBigData/MattRepo/wiki/Leaf-Classification-Project/_edit](https://github.com/SummerBigData/MattRepo/wiki/Leaf-Classification-Project/_edit)
+[https://github.com/SummerBigData/MattRepo/wiki/Leaf-Classification-Project/_edit](https://www.kaggle.com/abhmul/keras-convnet-lb-0-0052-w-visualization/comments)
 
 Here's a comparison using his method and using SciPy's image resize function.
 
