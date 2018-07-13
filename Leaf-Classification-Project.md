@@ -16,16 +16,20 @@ Now, I am trying to set up a CNN and utilize the images given to see if I can ge
 
 Here's a comparison using his method and using SciPy's image resize function.
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/scipyVsPathOsJoin.jpg)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/osPathJoin.png)
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/scipyVsPathOsJoin2.jpg)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/osPathJoin2.png)
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/scipyVsPathOsJoin3.jpg)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/osPathJoinImage6.png)
 
 As we can see, AbhijeetMulgund's method scales the dimensions so the image looks closer to the original image, but SciPy's image reshape function keeps more details of the images structure. So, to combat this problem I just increased the dimensions when using AbhijeetMulgund's method.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/ComparisonsofImage6.jpg)
 
-It should be noted that the dimensions of the original image are (331, 771). I then displayed the images of three different species that are in the training set to see how the shape of each the leaves change.
+It should be noted that the dimensions of the original image are (331, 771). Looking at the different species of leaves my main concern is using a lower dimension image since some of them look very identical.
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/verySimilar.jpg)
+
+I then displayed the images of three different species that are in the training set to see how the shape of each the leaves change.
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/3Spieces.jpg)
