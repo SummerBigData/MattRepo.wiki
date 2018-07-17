@@ -38,6 +38,6 @@ I then displayed the images of three different species that are in the training 
 
 Also, I computed the cosine similarity between the images of each species to see how similar each one was. I did this by picking out the first picture of each species in the training set and computing the cosine similarity between it and the rest of the nine images. I then took the average of all nine similarities for each species. The results can be found [here](https://github.com/SummerBigData/MattRepo/blob/master/LeafClassification/cosine_similarities.txt). I decided to look at the images of species that had cosine similarities between .6 and .7 (None were lower than .6).
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/CosineSimilarities.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/CosineSimilarities-2.jpg)
 
 Afterwards, I set a CNN (convolutional neural network) to see how well it would do. Images of size (96, 96) with a very basic CNN runs significantly slower than my SoftMax classifier and the rate of decreasing val_loss is much slower. I have yet to complete a full training session with it. So, I have switched gears for the time being to try to set up a VAE (variational autoencoder).
