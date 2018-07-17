@@ -36,7 +36,7 @@ I then displayed the images of three different species that are in the training 
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/3Spieces.jpg)
 
-Also, I computed the cosine similarity between the images of each species to see how similar each one was. I did this by picking out the first picture of each species in the training set and computing the cosine similarity between it and the rest of the nine images. I then took the average of all nine similarities for each species. The results can be found [here](https://github.com/SummerBigData/MattRepo/blob/master/LeafClassification/cosine_similarities.txt). I decided to look at the images of species that had cosine similarities between .6 and .7 (None were lower than .6).
+Also, I computed the cosine similarity between the images of each species to see how similar each one was. I did this by picking out the first picture of each species in the training set and computing the cosine similarity between it and the rest of the nine images. I then took the average of all nine similarities for each species. The larger the value the more similar the images are to each other. The results can be found [here](https://github.com/SummerBigData/MattRepo/blob/master/LeafClassification/cosine_similarities.txt). I decided to look at the images of species that had cosine similarities between .6 and .7 (None were lower than .6).
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/CosineSimilarities-2.jpg)
 
