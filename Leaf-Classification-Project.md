@@ -49,7 +49,8 @@ Afterwards, I set up the CNN to see how well it would do. Images of size (50, 50
 * Average pixel value
 
 I attached these features onto the pre-extracted features and ran my CNN with them to see if I could receive better results. After tweaking the amount of hidden layers and their sizes I was able to obtain a Kaggle score of 0.01763. This placed me around 180 on the public leader board. Unsure of what to do next I looked into using the variational auto-encoder (VAE) to see if there were any characteristics of the images that I was not taking into account. I set up a neural network to run on:
-`# VAE model = encoder + decoder
+`
+# VAE model = encoder + decoder
 # build encoder model
 inputs = Input(shape=input_shape, name='encoder_input')
 x = Dense(512, activation='relu')(inputs)
