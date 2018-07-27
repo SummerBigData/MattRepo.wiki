@@ -40,6 +40,43 @@ Also, I computed the cosine similarity between the images of each species to see
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/CosineSimilarities-2.jpg)
 
-Afterwards, I set up the CNN to see how well it would do. Images of size (50, 50) with a very basic CNN runs significantly slower than my SoftMax classifier and the rate of decreasing val_loss is much slower. After multiple trail and errors I was unable to beat my lowest score from the softmax classifier neural network. I tried increasing the image size to (100, 100), but received worse results so I reverted back to (50, 50) and tried to come up with a new idea. One of the top competitors in this competition discussed how he used the original images to gain more features that could be used to train our models. I ended up using the images
+Afterwards, I set up the CNN to see how well it would do. Images of size (50, 50) with a very basic CNN runs significantly slower than my SoftMax classifier and the rate of decreasing val_loss is much slower. I set up the model so that first the images would be convolved and pooled, flattened, ran through one dense hidden layer and attached to the pre-extracted features. These features were then ran through the network that was structured just like my origin al neural network. The over-all structure of my CNN will be shown later. After multiple trail and errors I was unable to beat my lowest score from the softmax classifier neural network. I tried increasing the image size to (100, 100), but received worse results so I reverted back to (50, 50) and tried to come up with a new idea. One of the top competitors in this competition discussed how he used the original images to gain more features that could be used to train our models. Following his advice I ended up using the images
 * Height
-* Length
+* Width
+* Aspect ratio
+* If they were horizontal or not
+* Square
+* Average pixel value
+I attached these features onto the pre-extracted features and ran my CNN with them to see if I could receive better results. After tweaking the amount of hidden layers and their sizes I was able to obtain a Kaggle score of 0.01763. This placed me around 180 on the public leader board. Unsure of what to do next I looked into using the variational auto-encoder (VAE) to see if there were any characteristics of the images that I was not taking into account. I set up a neural network to run on:
+`# VAE model = encoder + decoder
+# build encoder model
+inputs = Input(shape=input_shape, name='encoder_input')
+x = Dense(512, activation='relu')(inputs)
+x = Dropout(0.2)(x)
+x = Dense(320, activation = "relu")(x)
+x = Dropout(0.2)(x)
+x = Dense(240, activation = "relu")(x)
+x = Dropout(0.2)(x)
+x = Dense(192, activation = "relu")(x)
+z_mean = Dense(latent_dim, name='z_mean')(x)
+z_log_var = Dense(latent_dim, name='z_log_var')(x)
+
+# use reparameterization trick to push the sampling out as input
+# note that "output_shape" isn't necessary with the TensorFlow backend
+z = Lambda(sampling, output_shape=(latent_dim,), name='z')([z_mean, z_log_var])
+
+# instantiate encoder model
+encoder = Model(inputs, [z_mean, z_log_var, z], name='encoder')
+encoder.summary()
+plot_model(encoder, to_file='VAE/vae_mlp_encoder.png', show_shapes=True)
+
+# build decoder model
+latent_inputs = Input(shape=(latent_dim,), name='z_sampling')
+x = Dense(192, activation = "relu")(latent_inputs)
+x = Dropout(0.2)(x)
+x = Dense(240, activation = "relu")(x)
+x = Dropout(0.2)(x)
+x = Dense(320, activation = "relu")(x)
+x = Dropout(0.2)(x)
+x = Dense(512, activation='relu')(x)
+outputs = Dense(original_dim, activation='sigmoid')(x)`
