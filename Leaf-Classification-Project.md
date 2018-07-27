@@ -48,37 +48,25 @@ Afterwards, I set up the CNN to see how well it would do. Images of size (50, 50
 * Square
 * Average pixel value
 
-I attached these features onto the pre-extracted features and ran my CNN with them to see if I could receive better results. After tweaking the amount of hidden layers and their sizes I was able to obtain a Kaggle score of 0.01763. This placed me around 180 on the public leader board. Unsure of what to do next I looked into using the variational auto-encoder (VAE) to see if there were any characteristics of the images that I was not taking into account. I set up a neural network to run on:
+I attached these features onto the pre-extracted features and ran my CNN with them to see if I could receive better results. After tweaking the amount of hidden layers and their sizes I was able to obtain a Kaggle score of 0.01763. This placed me around 180 on the public leader board. Unsure of what to do next I looked into using the variational auto-encoder (VAE) to see if there were any characteristics of the images that I was not taking into account. I set up a neural network to run on that has the structure:
 
-`# VAE model = encoder + decoder`
-`# build encoder model`
-`inputs = Input(shape=input_shape, name='encoder_input')`
-`x = Dense(512, activation='relu')(inputs)`
-`x = Dropout(0.2)(x)`
-`x = Dense(320, activation = "relu")(x)`
-`x = Dropout(0.2)(x)`
-`x = Dense(240, activation = "relu")(x)`
-`x = Dropout(0.2)(x)`
-`x = Dense(192, activation = "relu")(x)`
-`z_mean = Dense(latent_dim, name='z_mean')(x)`
-`z_log_var = Dense(latent_dim, name='z_log_var')(x)`
 
-# use reparameterization trick to push the sampling out as input
-# note that "output_shape" isn't necessary with the TensorFlow backend
-z = Lambda(sampling, output_shape=(latent_dim,), name='z')([z_mean, z_log_var])
+It seems the thin, long leaves are very similar to one another, so that might be somthing I will need to address later if I am unable to obtain better results. 
 
-# instantiate encoder model
-encoder = Model(inputs, [z_mean, z_log_var, z], name='encoder')
-encoder.summary()
-plot_model(encoder, to_file='VAE/vae_mlp_encoder.png', show_shapes=True)
+My next plan of action was to use PCA on the images and attach the PCA images to the pre-extracted features along with the features I grabbed from each picture. The PCA works is that it takes each image and reduces it down to the specified number of principal components, where each component contains a certain amount of information from the picture. Thus, the less components the less information is retained from the image. I decided to do this with images of dimension (50, 50) since those worked best for the CNN. Here is a graph showing the relationship of how much information is retained versus the number of components specified.
 
-# build decoder model
-latent_inputs = Input(shape=(latent_dim,), name='z_sampling')
-x = Dense(192, activation = "relu")(latent_inputs)
-x = Dropout(0.2)(x)
-x = Dense(240, activation = "relu")(x)
-x = Dropout(0.2)(x)
-x = Dense(320, activation = "relu")(x)
-x = Dropout(0.2)(x)
-x = Dense(512, activation='relu')(x)
-outputs = Dense(original_dim, activation='sigmoid')(x)`
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/PCA/info_vs_comp.png)
+
+We can see that there is a certain point where increasing the number of principal components (N) gives us diminishing returns. It should be noted that majority of the information is contained within the first 40 principal components. The points marked are for different numbers of principal points that I investigated. Sklearn has a function that allows us to inverse transform our PCA images back into their original dimensions, here are the results:
+
+![]()
+
+We can see how the image quality gets worse as our number of components decreases. In the end I choose a PCA with N = 40. After attaching them to the other pre-extracted features I ran them through my softmax classifier NN. The setup was much the same as last time except after tweaking the hidden layers I had them set to have sizes 1000 for all three to receive the best Kaggle score. In hindsight I should have tried with less hidden layers since I was training with more features. At the time I didn't think about it since my NN worked best with three hidden layers for just the original pre-extracted features. That score was 0.01419, which placed me at around 145 on the public leader board. Then, I ran them through my CNN again. After tweaking the hidden layers I was able to receive a Kaggle score of 0.01340, which places me around 140 on the public leader board. My best CNN model was set up like this:
+
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/modelCombinedPCA.png)
+
+I decided to see what score I would get if I set my the number of principal components to 300 since that retained 95% of the information from the original image, and ended up receiving worse scores. Maybe this was due to having too many hidden layers or too large of hidden layers with the added features. At this point I could have fiddled around more with my CNN's hidden layers and convolutional layers, but I wanted to try something different first. After looking through the discussion boards for my competition I noticed some people used sklearn's LogisticRegression function to train their models and were receiving decent results. Their scores weren't as low as mine when I used a CNN, but they also didn't include the extra features and PCA images that mine did. So, I wanted to see if I could do better with that. First, I set up the logistic regression model that trained only on the pre-extracted features. Sklearn has a function called GridSearchCV that allows you to send in multiple inputs for each parameter (regularization, tolerance, etc.) and trains the model on each combination of these inputs, which makes finding the optimal parameters significantly easier and faster than creating model's and adjusting them in keras. Once I tweaked my model I was able to receive a Kaggle score of 0.03806, which is on par with what some other people were getting using this method. Then, I added just the extra features that I grabbed from each image, tweaked my model's parameters when training with them included, and received a Kaggle score of 0.02605, a significant improvement. I added the PCA images and trained my model with them attached to the pre-extracted features and the added features and was able to receive a Kaggle score of 0.01194. This put me around 125 on the public leader board. This score was obtained when I set my number of principal components to 30. If I went any higher or lower I received higher Kaggle scores, so 30 was the best amount to use. With this fact in mind I decided to go back to my original NN in keras. I noticed a lot of people used smaller NN than me qhen looking through the discussions again, so I decided to give it another shot. I set up my model like this:
+
+![]()
+
+I ran it with all of the added features I obtained from the images, including the PCA images (N = 30 this time), and received a Kaggle score of 0.00554, this put me around 45 on the leader board. I tried adjusting the size of the hidden layers and N for the PCA images to different amounts and was unable to receive a lower score.
