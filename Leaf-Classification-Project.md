@@ -51,7 +51,7 @@ Afterwards, I set up the CNN to see how well it would do. Images of size (50, 50
 I attached these features onto the pre-extracted features and ran my CNN with them to see if I could receive better results. After tweaking the amount of hidden layers and their sizes I was able to obtain a Kaggle score of 0.01763. This placed me around 180 on the public leader board. Unsure of what to do next I looked into using the variational auto-encoder (VAE) to see if there were any characteristics of the images that I was not taking into account. I set up a neural network to run on that has the structure:
 
 
-It seems the thin, long leaves are very similar to one another, so that might be somthing I will need to address later if I am unable to obtain better results. 
+It seems the thin, long leaves are very similar to one another, so that might be something I will need to address later if I am unable to obtain better results. 
 
 My next plan of action was to use PCA on the images and attach the PCA images to the pre-extracted features along with the features I grabbed from each picture. The PCA works is that it takes each image and reduces it down to the specified number of principal components, where each component contains a certain amount of information from the picture. Thus, the less components the less information is retained from the image. I decided to do this with images of dimension (50, 50) since those worked best for the CNN. Here is a graph showing the relationship of how much information is retained versus the number of components specified.
 
@@ -59,7 +59,7 @@ My next plan of action was to use PCA on the images and attach the PCA images to
 
 We can see that there is a certain point where increasing the number of principal components (N) gives us diminishing returns. It should be noted that majority of the information is contained within the first 40 principal components. The points marked are for different numbers of principal points that I investigated. Sklearn has a function that allows us to inverse transform our PCA images back into their original dimensions, here are the results:
 
-![]()
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/PCA/Original_vs_PCA.png)
 
 We can see how the image quality gets worse as our number of components decreases. In the end I choose a PCA with N = 40. After attaching them to the other pre-extracted features I ran them through my softmax classifier NN. The setup was much the same as last time except after tweaking the hidden layers I had them set to have sizes 1000 for all three to receive the best Kaggle score. In hindsight I should have tried with less hidden layers since I was training with more features. At the time I didn't think about it since my NN worked best with three hidden layers for just the original pre-extracted features. That score was 0.01419, which placed me at around 145 on the public leader board. Then, I ran them through my CNN again. After tweaking the hidden layers I was able to receive a Kaggle score of 0.01340, which places me around 140 on the public leader board. My best CNN model was set up like this:
 
