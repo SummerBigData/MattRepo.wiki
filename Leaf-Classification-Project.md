@@ -69,4 +69,4 @@ I decided to see what score I would get if I set my the number of principal comp
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/modelSoftmax2.png)
 
-I ran it with all of the added features I obtained from the images, including the PCA images (N = 30 this time), and received a Kaggle score of 0.00554, this put me around 45 on the leader board. I tried adjusting the size of the hidden layers and N for PCA to different amounts and was unable to receive a lower score.
+I ran it with all of the added features I obtained from the images, including the PCA images (N = 30 this time), and received a Kaggle score of 0.00554, this put me around 45 on the leader board. I tried adjusting the size of the hidden layers and N for PCA to different amounts and was unable to receive a lower score. Upon changing the seed of my code which changes what random values I will receive I got worse scores. This leads me to believe I lucked out with the seed I was adjusting my code on and it is not performing as well as I had thought. I am using sklearn again since that gives me more consistent results when I change the seed.
