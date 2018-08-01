@@ -50,6 +50,12 @@ Afterwards, I set up the CNN to see how well it would do. Images of size (50, 50
 
 I attached these features onto the pre-extracted features and ran my CNN with them to see if I could receive better results. After tweaking the amount of hidden layers and their sizes I was able to obtain a Kaggle score of 0.01763. This placed me around 180 on the public leader board. Unsure of what to do next I looked into using the variational auto-encoder (VAE) to see if there were any characteristics of the images that I was not taking into account. I set up a neural network to run on that has the structure:
 
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE1.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE2.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE3.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE4.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/Latent_Data.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/latent_data_zoomed.png)
 
 It seems the thin, long leaves are very similar to one another, so that might be something I will need to address later if I am unable to obtain better results. Also, the orientation of the thinner leaves might cause some confusion too while I am training my model.
 
