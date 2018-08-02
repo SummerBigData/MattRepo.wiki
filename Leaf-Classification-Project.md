@@ -109,4 +109,4 @@ Here is the same graph, but the pictures of each of the leaves now occupies each
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/PCA_displayed_pics_2.png)
 
-Same species are in their own clusters, but there are quite a few species that look similar to each other that are in big blobs. It also looks like orienting the species of leaves so that they are the same orientation as one another would help cluster some species closer together. 
+Some species are in their own clusters, but there are quite a few species that look similar to each other that are in big blobs. It also looks like orienting the species of leaves so that they are the same orientation as one another would help cluster some species closer together. 
