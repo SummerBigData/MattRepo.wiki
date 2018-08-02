@@ -83,10 +83,10 @@ I ran it with all of the added features I obtained from the images, including th
 
 My new results gave me a Kaggle score of a little of 0.012. Using sklearn's logistic regression gave me Kaggle scores of around 0.009, with the best being 0.00903. This placed me around 100 on the public leader board. There is another function I wanted to try out called TSNE from sklearn. It allows me to plot my data points after I used PCA on them to find patterns in the data. Here's the results where each color represents one of the 99 species.
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/PCA_displayed.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/PCA_displayed_2.png)
 
 Here is the same graph, but the pictures of each of the leaves now occupies each data point.
 
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/PCA_displayed_pics.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/PCA_displayed_pics_2.png)
 
 Same species are in their own clusters, but there are quite a few species that look similar to each other that are in big blobs. It also looks like orienting the species of leaves so that they are the same orientation as one another would help cluster some species closer together. 
