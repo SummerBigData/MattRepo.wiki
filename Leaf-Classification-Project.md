@@ -54,8 +54,8 @@ I attached these features onto the pre-extracted features and ran my CNN with th
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE2.png)
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE3.png)
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/VAE4.png)
-![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/Latent_Data.png)
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/latent_data_zoomed.png)
+![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/Latent_Data.png)
 
 It seems the thin, long leaves are very similar to one another, so that might be something I will need to address later if I am unable to obtain better results. Also, the orientation of the thinner leaves might cause some confusion too while I am training my model.
 
