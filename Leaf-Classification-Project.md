@@ -75,7 +75,7 @@ This [link](https://github.com/SummerBigData/MattRepo/blob/master/LeafClassifica
 
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/modelCombinedPCA.png)
 
-Note that this is a general look at my CNN, the sizes of the layers were not the sizes used when I received my best score. Following code by [Abhijeet Mulgund](https://www.kaggle.com/abhmul/keras-convnet-lb-0-0052-w-visualization/comments) in the discussions I was able to view what my hidden layers looked like. These images are not based on my best CNN run, but give a good representation of what each run looks like. Here is the leaf.
+Note that this is a general look at my CNN, the sizes of the layers were not the sizes used when I received my best score. Following code by [Abhijeet Mulgund](https://www.kaggle.com/abhmul/keras-convnet-lb-0-0052-w-visualization/notebook) in his discussions I was able to view what my hidden layers looked like. These images are not based on my best CNN run, but give a good representation of what each run looks like. Here is the leaf.
 
 ![](https://github.com/SummerBigData/MattRepo/blob/master/LeafClassification/cnn_vis/Quercus_Alnifolia.png)
 
