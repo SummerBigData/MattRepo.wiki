@@ -146,3 +146,5 @@ With this and the coordinates from t-SNE I was now averaging a Kaggle score of a
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/top_guess6.png)
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/top3_guess6.png)
 ![](https://raw.githubusercontent.com/SummerBigData/MattRepo/master/LeafClassification/images/hist6.png)
+
+I added in finding the perimeter through OpenCV and tweaked the logistic regression model. I received a Kaggle score of 0.00650 which places me at exactly 65 on the public leaderboard.
